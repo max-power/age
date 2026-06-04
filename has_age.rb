@@ -1,7 +1,8 @@
 module HasAge
   def has_age(column = :dob)
     define_method(:age) do |at: Time.current|
-      Age.new(public_send(column)).at(at)
+      dob = public_send(column)
+      Age.new(dob).at(at) if dob
     end
   end
 end
