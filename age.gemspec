@@ -1,6 +1,6 @@
 Gem::Specification.new do |s|
   s.name        = 'power-age'
-  s.version     = '1.0.2'
+  s.version     = '1.1.0'
   s.author      = 'Kevin Melchert'
   s.email       = 'kevin.melchert@gmail.com'
   s.summary     = 'Age Calculator'
